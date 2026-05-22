@@ -1,4 +1,4 @@
-# 🏥 MediMind — Medical AI Chatbot
+#  MediMind Medical AI Chatbot
 
 A retrieval-augmented medical chatbot with long-term memory, built with Gemma 3, MongoDB Atlas, and Gradio.
 Answers health questions grounded in real clinical Q&A data — no hallucinations.
