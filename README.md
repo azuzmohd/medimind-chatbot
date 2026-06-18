@@ -1,7 +1,7 @@
 #  MediMind Medical AI Chatbot
 
 A retrieval-augmented medical chatbot with long-term memory, built with Gemma 3, MongoDB Atlas, and Gradio.
-Answers health questions grounded in real clinical Q&A data — no hallucinations.
+Answers health questions grounded in real clinical Q&A data.
 
 ---
 
@@ -9,10 +9,10 @@ Answers health questions grounded in real clinical Q&A data — no hallucination
 
 ```
 rag-chatbot/
-├── ingest.py        # One-time: download medical dataset → chunk → embed → store
+├── ingest.py        # One time: When runned it will download medical dataset, chunk, embed, store
 ├── rag_engine.py    # All RAG logic (retrieval, memory, prompting, streaming)
-├── app.py           # Gradio UI only — MediMind interface
-├── .env             # Your secrets (never commit this)
+├── app.py           # Gradio UI only MediMind interface
+├── .env             
 ├── requirements.txt
 └── README.md
 ```
@@ -21,7 +21,7 @@ rag-chatbot/
 
 ## Dataset
 
-**MedAlpaca Medical Meadow MEDIQA** — ~14,000 real medical Q&A pairs from clinical sources.
+**MedAlpaca Medical Meadow MEDIQA**  ~14,000 real medical Q&A pairs from clinical sources.
 Auto-downloaded from Hugging Face when you run `python ingest.py`.
 
 Topics covered: symptoms, diagnoses, treatments, medications, lab results, and more.
